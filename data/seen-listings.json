@@ -1176,6 +1176,14 @@
     "firstSeen": "2026-11-20"
   },
   {
+    "id": "100-Monte-Vis,---03-126,-Irvine,-CA-92602",
+    "firstSeen": "2026-12-19"
+  },
+  {
+    "id": "100-Monte-Vis,---05-145,-Irvine,-CA-92602",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "100-Monte-Vis,---06-156,-Irvine,-CA-92602",
     "firstSeen": "2026-11-03"
   },
@@ -1644,12 +1652,24 @@
     "firstSeen": "2026-08-11"
   },
   {
+    "id": "100-Virtuoso,---07-07209,-Irvine,-CA-92620",
+    "firstSeen": "2026-12-19"
+  },
+  {
+    "id": "100-Virtuoso,---08-08102,-Irvine,-CA-92620",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "100-Virtuoso,---08-08211,-Irvine,-CA-92620",
     "firstSeen": "2026-11-17"
   },
   {
     "id": "100-Virtuoso,---11-11307,-Irvine,-CA-92620",
     "firstSeen": "2026-11-19"
+  },
+  {
+    "id": "100-Virtuoso,---12-12203,-Irvine,-CA-92620",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "100-Virtuoso,---12-12208,-Irvine,-CA-92620",
@@ -1760,6 +1780,10 @@
     "firstSeen": "2026-10-09"
   },
   {
+    "id": "1000-Archway,---01-3207,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "1000-Archway,---07-4112,-Irvine,-CA-92618",
     "firstSeen": "2026-08-06"
   },
@@ -1776,6 +1800,10 @@
     "firstSeen": "2026-11-03"
   },
   {
+    "id": "1000-Archway,---11-5302,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "1000-Archway,---11-5303,-Irvine,-CA-92618",
     "firstSeen": "2026-08-05"
   },
@@ -1786,6 +1814,10 @@
   {
     "id": "1000-Archway,---13-5211,-Irvine,-CA-92618",
     "firstSeen": "2026-09-15"
+  },
+  {
+    "id": "1000-Archway,---18-5228,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "1000-Archway,---20-6305,-Irvine,-CA-92618",
@@ -1802,6 +1834,14 @@
   {
     "id": "1000-Archway,---25-6323,-Irvine,-CA-92618",
     "firstSeen": "2026-08-04"
+  },
+  {
+    "id": "1000-Archway,---27-2207,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-19"
+  },
+  {
+    "id": "1000-Archway,---27-2307,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "1000-Archway,---32-2222,-Irvine,-CA-92618",
@@ -2064,6 +2104,10 @@
     "firstSeen": "2026-08-08"
   },
   {
+    "id": "1015-N-Moraga-St,-Anaheim,-CA-92801",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "1016-Citron-Rd,-Fullerton,-CA-92835",
     "firstSeen": "2026-10-24"
   },
@@ -2262,6 +2306,10 @@
   {
     "id": "105-Quail-Rdg,---01-1028,-Irvine,-CA-92603",
     "firstSeen": "2026-10-30"
+  },
+  {
+    "id": "105-Quail-Rdg,---03-1102,-Irvine,-CA-92603",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "105-Quail-Rdg,---08-0226,-Irvine,-CA-92603",
@@ -4640,6 +4688,10 @@
     "firstSeen": "2026-10-31"
   },
   {
+    "id": "142-Full-Sun,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "142-Granada-Ave,-Long-Beach,-CA-90803",
     "firstSeen": "2026-10-20"
   },
@@ -4884,6 +4936,10 @@
     "firstSeen": "2026-11-25"
   },
   {
+    "id": "14901-Newport-Ave,-Apt-110,-Tustin,-CA-92780",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "14901-Newport-Ave,-Apt-114,-Tustin,-CA-92780",
     "firstSeen": "2026-08-04"
   },
@@ -4894,6 +4950,10 @@
   {
     "id": "14901-Newport-Ave,-Apt-156,-Tustin,-CA-92780",
     "firstSeen": "2026-09-27"
+  },
+  {
+    "id": "14901-Newport-Ave,-Apt-158,-Tustin,-CA-92780",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "14901-Newport-Ave,-Apt-2,-Tustin,-CA-92780",
@@ -6444,12 +6504,20 @@
     "firstSeen": "2026-08-05"
   },
   {
+    "id": "1837-E-3rd-St,-Long-Beach,-CA-90802",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "18427-Studebaker-Rd,-Cerritos,-CA-90703",
     "firstSeen": "2026-10-11"
   },
   {
     "id": "1850-Whittier-Ave,-Costa-Mesa,-CA-92627",
     "firstSeen": "2026-10-11"
+  },
+  {
+    "id": "18504-Beach-Blvd,-Unit-356,-Huntington-Beach,-CA-92648",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "18527-San-Antonio-St,-Fountain-Valley,-CA-92708",
@@ -6628,12 +6696,20 @@
     "firstSeen": "2026-10-30"
   },
   {
+    "id": "1901-E-1st-St,---1-230,-Santa-Ana,-CA-92705",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "1901-E-1st-St,---1-259,-Santa-Ana,-CA-92705",
     "firstSeen": "2026-08-05"
   },
   {
     "id": "1901-E-1st-St,---1-291,-Santa-Ana,-CA-92705",
     "firstSeen": "2026-08-15"
+  },
+  {
+    "id": "1901-E-1st-St,---1-331,-Santa-Ana,-CA-92705",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "1901-E-1st-St,---1-346,-Santa-Ana,-CA-92705",
@@ -6666,6 +6742,10 @@
   {
     "id": "1901-E-1st-St,---1-490,-Santa-Ana,-CA-92705",
     "firstSeen": "2026-10-30"
+  },
+  {
+    "id": "1901-E-1st-St,---1-552,-Santa-Ana,-CA-92705",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "1901-N-Spurgeon-St,-Santa-Ana,-CA-92706",
@@ -7052,6 +7132,10 @@
     "firstSeen": "2026-08-09"
   },
   {
+    "id": "2-Milano-Dr,---43-2336,-Newport-Beach,-CA-92660",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "2-Milano-Dr,---46-2432,-Newport-Beach,-CA-92660",
     "firstSeen": "2026-09-09"
   },
@@ -7134,6 +7218,10 @@
   {
     "id": "2015-N-Bush-St,-Santa-Ana,-CA-92706",
     "firstSeen": "2026-08-24"
+  },
+  {
+    "id": "2016-Arapahoe,-Tustin,-CA-92782",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "2016-E-Commonwealth-Ave,-Fullerton,-CA-92831",
@@ -7404,8 +7492,20 @@
     "firstSeen": "2026-11-05"
   },
   {
+    "id": "21100-Spectrum,---01-25117,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "21100-Spectrum,---01-25439,-Irvine,-CA-92618",
     "firstSeen": "2026-11-17"
+  },
+  {
+    "id": "21100-Spectrum,---02-23326,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-19"
+  },
+  {
+    "id": "21100-Spectrum,---02-23415,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "21100-Spectrum,---03-27313,-Irvine,-CA-92618",
@@ -8388,12 +8488,24 @@
     "firstSeen": "2026-09-09"
   },
   {
+    "id": "23511-Aliso-Creek-Rd,---05-058,-Aliso-Viejo,-CA-92656",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "23511-Aliso-Creek-Rd,---06-074,-Aliso-Viejo,-CA-92656",
     "firstSeen": "2026-11-06"
   },
   {
     "id": "23511-Aliso-Creek-Rd,---08-089,-Aliso-Viejo,-CA-92656",
     "firstSeen": "2026-08-06"
+  },
+  {
+    "id": "23511-Aliso-Creek-Rd,---08-098,-Aliso-Viejo,-CA-92656",
+    "firstSeen": "2026-12-19"
+  },
+  {
+    "id": "23511-Aliso-Creek-Rd,---09-105,-Aliso-Viejo,-CA-92656",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "23511-Aliso-Creek-Rd,---09-106,-Aliso-Viejo,-CA-92656",
@@ -8466,6 +8578,10 @@
   {
     "id": "236-Terra-Cotta,-Irvine,-CA-92603",
     "firstSeen": "2026-10-18"
+  },
+  {
+    "id": "2360-S-Diamond-Bar-Blvd,-Unit-J,-Diamond-Bar,-CA-91765",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "2360-S-Diamond-Bar-Blvd,-Unit-K,-Diamond-Bar,-CA-91765",
@@ -9008,8 +9124,16 @@
     "firstSeen": "2026-10-30"
   },
   {
+    "id": "25-Palatine,---20-230,-Irvine,-CA-92612",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "25-Palatine,---20-247,-Irvine,-CA-92612",
     "firstSeen": "2026-08-04"
+  },
+  {
+    "id": "25-Palatine,---20-250,-Irvine,-CA-92612",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "25-Palatine,---20-303,-Irvine,-CA-92612",
@@ -9024,12 +9148,28 @@
     "firstSeen": "2026-11-24"
   },
   {
+    "id": "25-Palatine,---25-230,-Irvine,-CA-92612",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "25-Palatine,---25-240,-Irvine,-CA-92612",
     "firstSeen": "2026-08-07"
   },
   {
+    "id": "25-Palatine,---25-414,-Irvine,-CA-92612",
+    "firstSeen": "2026-12-19"
+  },
+  {
+    "id": "25-Palatine,---30-134,-Irvine,-CA-92612",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "25-Palatine,---30-218,-Irvine,-CA-92612",
     "firstSeen": "2026-08-04"
+  },
+  {
+    "id": "25-Palatine,---30-321,-Irvine,-CA-92612",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "25-Palatine,---30-341,-Irvine,-CA-92612",
@@ -9040,12 +9180,20 @@
     "firstSeen": "2026-08-11"
   },
   {
+    "id": "25-Palatine,---30-427,-Irvine,-CA-92612",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "25-Palatine,---45-130,-Irvine,-CA-92612",
     "firstSeen": "2026-11-22"
   },
   {
     "id": "25-Palatine,---70-301,-Irvine,-CA-92612",
     "firstSeen": "2026-11-21"
+  },
+  {
+    "id": "25-Palatine,---70-315,-Irvine,-CA-92612",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "250-E-Acacia-St,-Apt-207,-Brea,-CA-92821",
@@ -9896,6 +10044,10 @@
     "firstSeen": "2026-12-02"
   },
   {
+    "id": "2777-Alton-Pkwy,---001-150,-Irvine,-CA-92606",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "2777-Alton-Pkwy,---002-109,-Irvine,-CA-92606",
     "firstSeen": "2026-09-08"
   },
@@ -10038,6 +10190,10 @@
   {
     "id": "28192-Via,-Alfonse,-Laguna-Niguel,-CA-92677",
     "firstSeen": "2026-10-20"
+  },
+  {
+    "id": "282-Redondo-Ave,-Unit-302,-Long-Beach,-CA-90803",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "2823-Player-Ln,-Tustin,-CA-92782",
@@ -10312,6 +10468,10 @@
     "firstSeen": "2026-11-24"
   },
   {
+    "id": "299-N-State-College-Blvd,---15-1005,-Orange,-CA-92868",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "299-N-State-College-Blvd,---15-1009,-Orange,-CA-92868",
     "firstSeen": "2026-10-30"
   },
@@ -10404,6 +10564,10 @@
     "firstSeen": "2026-08-12"
   },
   {
+    "id": "299-N-State-College-Blvd,---93-3068,-Orange,-CA-92868",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "299-N-State-College-Blvd,---93-4010,-Orange,-CA-92868",
     "firstSeen": "2026-08-11"
   },
@@ -10426,6 +10590,10 @@
   {
     "id": "299-N-State-College-Blvd,---93-4083,-Orange,-CA-92868",
     "firstSeen": "2026-10-08"
+  },
+  {
+    "id": "299-N-State-College-Blvd,---93-4084,-Orange,-CA-92868",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "299-N-State-College-Blvd,---97-2122,-Orange,-CA-92868",
@@ -10528,6 +10696,10 @@
     "firstSeen": "2026-10-30"
   },
   {
+    "id": "3-Bear-Paw,---3567,-Irvine,-CA-92604",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "3-Compass-Ct,-Aliso-Viejo,-CA-92656",
     "firstSeen": "2026-10-17"
   },
@@ -10602,6 +10774,10 @@
   {
     "id": "30001-Golden-Lantern,-Apt-305,-Laguna-Niguel,-CA-92677",
     "firstSeen": "2026-11-10"
+  },
+  {
+    "id": "30001-Golden-Lantern,-Apt-317,-Laguna-Niguel,-CA-92677",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "30041-Tessier,-Apt-101,-Laguna-Niguel,-CA-92677",
@@ -10886,6 +11062,14 @@
   {
     "id": "3100-E-Yorba-Linda-Blvd,---J12,-Fullerton,-CA-92831",
     "firstSeen": "2026-09-10"
+  },
+  {
+    "id": "3100-E-Yorba-Linda-Blvd,---J15,-Fullerton,-CA-92831",
+    "firstSeen": "2026-12-19"
+  },
+  {
+    "id": "3100-E-Yorba-Linda-Blvd,-Apt-A07,-Fullerton,-CA-92831",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "3100-E-Yorba-Linda-Blvd,-Apt-A26,-Fullerton,-CA-92831",
@@ -11900,6 +12084,10 @@
     "firstSeen": "2026-08-11"
   },
   {
+    "id": "3883-Parkview-Ln,---601-13,-Irvine,-CA-92612",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "3883-Parkview-Ln,---601-14,-Irvine,-CA-92612",
     "firstSeen": "2026-08-04"
   },
@@ -11988,12 +12176,24 @@
     "firstSeen": "2026-08-04"
   },
   {
+    "id": "3883-Parkview-Ln,---701-19,-Irvine,-CA-92612",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "3883-Parkview-Ln,---70110,-Irvine,-CA-92612",
     "firstSeen": "2026-09-15"
   },
   {
+    "id": "3883-Parkview-Ln,---800-22,-Irvine,-CA-92612",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "3883-Parkview-Ln,---800-25,-Irvine,-CA-92612",
     "firstSeen": "2026-08-04"
+  },
+  {
+    "id": "3883-Parkview-Ln,---800-26,-Irvine,-CA-92612",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "3883-Parkview-Ln,---800-37,-Irvine,-CA-92612",
@@ -12564,6 +12764,10 @@
     "firstSeen": "2026-08-15"
   },
   {
+    "id": "425-Merrimac-Way,-Apt-F301,-Costa-Mesa,-CA-92626",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "425-N-Roni-Ln,-Anaheim,-CA-92807",
     "firstSeen": "2026-10-11"
   },
@@ -13012,6 +13216,10 @@
     "firstSeen": "2026-11-26"
   },
   {
+    "id": "500-Cardiff,---07-228,-Irvine,-CA-92606",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "500-Cardiff,---08-259,-Irvine,-CA-92606",
     "firstSeen": "2026-08-05"
   },
@@ -13022,6 +13230,10 @@
   {
     "id": "500-Cardiff,---09-291,-Irvine,-CA-92606",
     "firstSeen": "2026-11-17"
+  },
+  {
+    "id": "500-Cardiff,---09-295,-Irvine,-CA-92606",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "500-Cardiff,---10-299,-Irvine,-CA-92606",
@@ -13234,6 +13446,10 @@
   {
     "id": "5022-Paseo-Dali,-Irvine,-CA-92603",
     "firstSeen": "2026-09-01"
+  },
+  {
+    "id": "5022-Waverider-Cir,-Apt-A,-Huntington-Beach,-CA-92649",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "5029-Fidler-Ave,-Lakewood,-CA-90712",
@@ -14196,6 +14412,10 @@
     "firstSeen": "2026-08-11"
   },
   {
+    "id": "6500-Roosevelt,---03-0337,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "6500-Roosevelt,---07-0718,-Irvine,-CA-92618",
     "firstSeen": "2026-11-24"
   },
@@ -14234,6 +14454,18 @@
   {
     "id": "6500-Roosevelt,---12-1222,-Irvine,-CA-92618",
     "firstSeen": "2026-08-14"
+  },
+  {
+    "id": "6500-Roosevelt,---12-1232,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-19"
+  },
+  {
+    "id": "6500-Roosevelt,---14-1423,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-19"
+  },
+  {
+    "id": "6500-Roosevelt,---14-1427,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "6500-Roosevelt,---16-1632,-Irvine,-CA-92618",
@@ -14780,6 +15012,10 @@
     "firstSeen": "2026-10-31"
   },
   {
+    "id": "748-Newport-Ave,-Long-Beach,-CA-90804",
+    "firstSeen": "2026-12-19"
+  },
+  {
     "id": "75-Darby,-Irvine,-CA-92620",
     "firstSeen": "2026-09-01"
   },
@@ -14906,6 +15142,10 @@
   {
     "id": "7725-Gateway,---03-3145,-Irvine,-CA-92618",
     "firstSeen": "2026-11-24"
+  },
+  {
+    "id": "7725-Gateway,---03-3446,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "773-Orizaba-Ave,-Long-Beach,-CA-90804",
@@ -15674,6 +15914,10 @@
   {
     "id": "8945-Riverbend-Dr,---11-140,-Huntington-Beach,-CA-92647",
     "firstSeen": "2026-11-27"
+  },
+  {
+    "id": "8945-Riverbend-Dr,---13-150,-Huntington-Beach,-CA-92647",
+    "firstSeen": "2026-12-19"
   },
   {
     "id": "9-Stanford-Ct,-Unit-102,-Irvine,-CA-92612",
