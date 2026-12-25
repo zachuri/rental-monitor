@@ -160,8 +160,16 @@
     "firstSeen": "2026-10-30"
   },
   {
+    "id": "1-Park,-Newport---1300-205,-Newport-Beach,-CA-92660",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "1-Park,-Newport---1300-305,-Newport-Beach,-CA-92660",
     "firstSeen": "2026-10-13"
+  },
+  {
+    "id": "1-Park,-Newport---1330-101,-Newport-Beach,-CA-92660",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "1-Park,-Newport---1550,-Newport-Beach,-CA-92660",
@@ -382,6 +390,10 @@
   {
     "id": "1-San-Leon,---21-327,-Irvine,-CA-92606",
     "firstSeen": "2026-10-18"
+  },
+  {
+    "id": "1-San-Leon,---21-339,-Irvine,-CA-92606",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "1-San-Leon,---22-349,-Irvine,-CA-92606",
@@ -772,6 +784,10 @@
     "firstSeen": "2026-10-08"
   },
   {
+    "id": "100-Family-Tree,---01-0112,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "100-Family-Tree,---02-0212,-Irvine,-CA-92618",
     "firstSeen": "2026-11-19"
   },
@@ -896,6 +912,10 @@
     "firstSeen": "2026-11-23"
   },
   {
+    "id": "100-Grand-Canal,---06-2031,-Irvine,-CA-92620",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "100-Grand-Canal,---06-2032,-Irvine,-CA-92620",
     "firstSeen": "2026-08-12"
   },
@@ -992,12 +1012,20 @@
     "firstSeen": "2026-08-12"
   },
   {
+    "id": "100-Grand-Canal,---15-0624,-Irvine,-CA-92620",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "100-Grand-Canal,---15-0923,-Irvine,-CA-92620",
     "firstSeen": "2026-10-10"
   },
   {
     "id": "100-Grand-Canal,---16-0638,-Irvine,-CA-92620",
     "firstSeen": "2026-11-01"
+  },
+  {
+    "id": "100-Grand-Canal,---17-2436,-Irvine,-CA-92620",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "100-Grand-Canal,---18-0726,-Irvine,-CA-92620",
@@ -1794,6 +1822,10 @@
   {
     "id": "100-Wycliffe,---03-0347,-Irvine,-CA-92602",
     "firstSeen": "2026-11-25"
+  },
+  {
+    "id": "100-Wycliffe,---03-0353,-Irvine,-CA-92602",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "100-Wycliffe,---03-0354,-Irvine,-CA-92602",
@@ -3520,6 +3552,10 @@
     "firstSeen": "2026-11-25"
   },
   {
+    "id": "1235-W-Town-And-Country-Rd,-Apt-2209,-Orange,-CA-92868",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "1235-W-Town-And-Country-Rd,-Apt-2216,-Orange,-CA-92868",
     "firstSeen": "2026-08-05"
   },
@@ -3542,6 +3578,10 @@
   {
     "id": "1235-W-Town-And-Country-Rd,-Apt-3128,-Orange,-CA-92868",
     "firstSeen": "2026-08-05"
+  },
+  {
+    "id": "1235-W-Town-And-Country-Rd,-Apt-3215,-Orange,-CA-92868",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "1235-W-Town-And-Country-Rd,-Apt-3224,-Orange,-CA-92868",
@@ -3670,6 +3710,10 @@
   {
     "id": "12575-9th-St,-Garden-Grove,-CA-92840",
     "firstSeen": "2026-10-11"
+  },
+  {
+    "id": "12585-Cluster-Pines-Rd,-Garden-Grove,-CA-92845",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "1259-Mendez-Dr,-Fullerton,-CA-92833",
@@ -4164,6 +4208,10 @@
     "firstSeen": "2026-12-22"
   },
   {
+    "id": "13211-Myford-Rd,---10-1021,-Tustin,-CA-92782",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "13211-Myford-Rd,---10-1022,-Tustin,-CA-92782",
     "firstSeen": "2026-08-04"
   },
@@ -4346,6 +4394,10 @@
   {
     "id": "13408-Heritage-Way,---19-610,-Tustin,-CA-92782",
     "firstSeen": "2026-08-04"
+  },
+  {
+    "id": "13408-Heritage-Way,---20-622,-Tustin,-CA-92782",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "13408-Heritage-Way,---22-656,-Tustin,-CA-92782",
@@ -6560,6 +6612,10 @@
     "firstSeen": "2026-10-24"
   },
   {
+    "id": "18000-Spectrum,---16,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "18000-Spectrum,---7,-Irvine,-CA-92618",
     "firstSeen": "2026-11-19"
   },
@@ -7064,6 +7120,10 @@
     "firstSeen": "2026-08-05"
   },
   {
+    "id": "1921-S-Union-St,-Unit-2064,-Anaheim,-CA-92805",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "1921-S-Union-St,-Unit-3004,-Anaheim,-CA-92805",
     "firstSeen": "2026-11-19"
   },
@@ -7084,8 +7144,16 @@
     "firstSeen": "2026-11-03"
   },
   {
+    "id": "1921-S-Union-St,-Unit-4047,-Anaheim,-CA-92805",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "1921-S-Union-St,-Unit-4064,-Anaheim,-CA-92805",
     "firstSeen": "2026-10-19"
+  },
+  {
+    "id": "1921-S-Union-St,-Unit-4073,-Anaheim,-CA-92805",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "1921-S-Union-St,-Unit-4074,-Anaheim,-CA-92805",
@@ -7254,6 +7322,10 @@
   {
     "id": "2-Enterprise,-Apt-6203,-Aliso-Viejo,-CA-92656",
     "firstSeen": "2026-10-30"
+  },
+  {
+    "id": "2-Enterprise,-Apt-6216,-Aliso-Viejo,-CA-92656",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "2-Enterprise,-Apt-6316,-Aliso-Viejo,-CA-92656",
@@ -7634,6 +7706,10 @@
   {
     "id": "208-S-Illinois-St,-Apt-103,-Anaheim,-CA-92805",
     "firstSeen": "2026-08-25"
+  },
+  {
+    "id": "2080-S-Margie-Ln,-Anaheim,-CA-92802",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "20819-Elaine-Ave,-Lakewood,-CA-90715",
@@ -8408,6 +8484,10 @@
     "firstSeen": "2026-11-01"
   },
   {
+    "id": "2235-W-Broadway,---M113,-Anaheim,-CA-92804",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "2235-W-Broadway,---M201,-Anaheim,-CA-92804",
     "firstSeen": "2026-11-07"
   },
@@ -8692,6 +8772,10 @@
     "firstSeen": "2026-08-04"
   },
   {
+    "id": "235-W-Orangewod-Ave,-Apt-04B,-Anaheim,-CA-92802",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "235-W-Orangewod-Ave,-Apt-06C,-Anaheim,-CA-92802",
     "firstSeen": "2026-11-19"
   },
@@ -8706,6 +8790,10 @@
   {
     "id": "235-W-Orangewood-Ave,-Apt-21D,-Anaheim,-CA-92802",
     "firstSeen": "2026-11-03"
+  },
+  {
+    "id": "235-W-Orangewood-Ave,-Apt-32B,-Anaheim,-CA-92802",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "2350-Sutter-Way,-Unit-250,-Fullerton,-CA-92833",
@@ -8952,8 +9040,20 @@
     "firstSeen": "2026-08-06"
   },
   {
+    "id": "24152-Hollyoak,---04H,-Aliso-Viejo,-CA-92656",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "24152-Hollyoak,---08F,-Aliso-Viejo,-CA-92656",
     "firstSeen": "2026-08-05"
+  },
+  {
+    "id": "24152-Hollyoak,---12A,-Aliso-Viejo,-CA-92656",
+    "firstSeen": "2026-12-25"
+  },
+  {
+    "id": "24152-Hollyoak,---12C,-Aliso-Viejo,-CA-92656",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "24152-Hollyoak,---12F,-Aliso-Viejo,-CA-92656",
@@ -8976,8 +9076,20 @@
     "firstSeen": "2026-08-05"
   },
   {
+    "id": "24152-Hollyoak,---44D,-Aliso-Viejo,-CA-92656",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "24152-Hollyoak,---44F,-Aliso-Viejo,-CA-92656",
     "firstSeen": "2026-08-04"
+  },
+  {
+    "id": "24152-Hollyoak,---44K,-Aliso-Viejo,-CA-92656",
+    "firstSeen": "2026-12-25"
+  },
+  {
+    "id": "24152-Hollyoak,---45C,-Aliso-Viejo,-CA-92656",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "24152-Hollyoak,---45F,-Aliso-Viejo,-CA-92656",
@@ -9172,6 +9284,10 @@
     "firstSeen": "2026-09-18"
   },
   {
+    "id": "24555-Los-Alisos-Blvd,---17-304,-Laguna-Hills,-CA-92653",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "24555-Los-Alisos-Blvd,---18-211,-Laguna-Hills,-CA-92653",
     "firstSeen": "2026-11-04"
   },
@@ -9262,6 +9378,10 @@
   {
     "id": "2480-Irvine-Blvd,---08-124,-Tustin,-CA-92782",
     "firstSeen": "2026-08-07"
+  },
+  {
+    "id": "2480-Irvine-Blvd,---08-128,-Tustin,-CA-92782",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "2480-Irvine-Blvd,---11-188,-Tustin,-CA-92782",
@@ -9868,6 +9988,10 @@
     "firstSeen": "2026-11-08"
   },
   {
+    "id": "26033-Moulton-Pkwy,---004-60,-Laguna-Hills,-CA-92653",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "26033-Moulton-Pkwy,---006-84,-Laguna-Hills,-CA-92653",
     "firstSeen": "2026-11-22"
   },
@@ -9886,6 +10010,10 @@
   {
     "id": "26033-Moulton-Pkwy,---008-121,-Laguna-Hills,-CA-92653",
     "firstSeen": "2026-08-07"
+  },
+  {
+    "id": "26033-Moulton-Pkwy,---008-122,-Laguna-Hills,-CA-92653",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "26033-Moulton-Pkwy,---008-124,-Laguna-Hills,-CA-92653",
@@ -10078,6 +10206,10 @@
   {
     "id": "26600-Oso-Pkwy,---1-320,-Mission-Viejo,-CA-92691",
     "firstSeen": "2026-12-23"
+  },
+  {
+    "id": "26600-Oso-Pkwy,---1-434,-Mission-Viejo,-CA-92691",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "26600-Oso-Pkwy,---2-209,-Mission-Viejo,-CA-92691",
@@ -12368,6 +12500,10 @@
     "firstSeen": "2026-10-30"
   },
   {
+    "id": "381-Sable,---09-0972,-Rancho-Santa-Margarita,-CA-92688",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "381-Sable,---10-1032,-Rancho-Santa-Margarita,-CA-92688",
     "firstSeen": "2026-08-14"
   },
@@ -12964,6 +13100,10 @@
     "firstSeen": "2026-10-17"
   },
   {
+    "id": "407-S-Gain-St,-Anaheim,-CA-92804",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "408-Clay-Ave,-Huntington-Beach,-CA-92648",
     "firstSeen": "2026-09-28"
   },
@@ -13524,6 +13664,10 @@
     "firstSeen": "2026-11-27"
   },
   {
+    "id": "50-Prism,---07-4124,-Irvine,-CA-92618",
+    "firstSeen": "2026-12-25"
+  },
+  {
     "id": "50-Prism,---07-4339,-Irvine,-CA-92618",
     "firstSeen": "2026-10-30"
   },
@@ -13894,6 +14038,10 @@
   {
     "id": "5125-W-Crystal-Ln,-Santa-Ana,-CA-92704",
     "firstSeen": "2026-08-23"
+  },
+  {
+    "id": "5132-Hamer-Ln,-Placentia,-CA-92870",
+    "firstSeen": "2026-12-25"
   },
   {
     "id": "514-17th-St,-Apt-B,-Huntington-Beach,-CA-92648",
