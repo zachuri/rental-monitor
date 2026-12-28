@@ -51,24 +51,13 @@ In your new repository:
 
 ### 4. Edit `monitor-config.yml`
 
-Open `monitor-config.yml` and update the values for your target area. This
-private copy uses a circular Orange County search so several nearby cities fit
-in one API request:
+Open [monitor-config.yml](monitor-config.yml) to adjust the search. This private
+copy targets whole one-bedroom rentals under $2,000 per month in central Orange
+County, using one circular area query per API request.
 
-```yaml
-search:
-  latitude: 33.739224
-  longitude: -117.858379
-  radius: 18               # Miles
-
-streets: []                # Empty means the entire search area
-
-price_caps:                # Max total monthly rent per bedroom count
-  2br: YOUR_2BR_CAP
-  3br: YOUR_3BR_CAP
-
-bedrooms: "2:3"            # Bedroom range for the API query
-```
+The config owns the current area coordinates, radius, bedroom count, and rent
+cap. `price_caps` is inclusive, so the configured cap is one cent below the
+budget cutoff. An empty `streets` list matches the entire search area.
 
 ### 5. Push
 
@@ -76,10 +65,10 @@ Commit and push your `monitor-config.yml` changes. The **Setup Validation**
 workflow triggers automatically whenever `monitor-config.yml` is pushed to
 `main` and will open a GitHub Issue if anything is missing.
 
-> **Using the default config?** If you are happy with the Newport Coast sample
-> values and have not edited `monitor-config.yml`, the path-filtered trigger
-> will not fire. In that case, go to **Actions → Setup Validation → Run
-> workflow** and trigger it manually to confirm your secret is in place.
+> **Using the default config?** If you have not edited `monitor-config.yml`,
+> the path-filtered trigger will not fire. In that case, go to **Actions → Setup
+> Validation → Run workflow** and trigger it manually to confirm your secret is
+> in place.
 
 Once setup passes, wait for the next scheduled run (8 AM Pacific by default)
 or trigger the **Rental Monitor** workflow manually from the **Actions** tab.
@@ -130,7 +119,8 @@ the failed run. You will never mistake silence for success.
 
 A synthetic fixture at `data/fixtures/oc-sample-response.json` covers the
 area-wide and price-cap behavior in this private configuration. You can test
-the full pipeline locally without making any API calls:
+the filtering and digest preview locally without making any API calls. Install
+`jq` and mikefarah/yq v4 first (`brew install jq yq` on macOS):
 
 ```bash
 ./simulate.sh
@@ -153,7 +143,8 @@ below $2,000 and rejects rents at or above $2,000 and the cheaper two-bedroom re
 │       └── setup.yml            # One-shot setup validation
 ├── data/
 │   ├── fixtures/
-│   │   └── sample-response.json # Synthetic listings for local testing
+│   │   ├── oc-sample-response.json # Default simulation fixture
+│   │   └── sample-response.json    # Generic synthetic listings
 │   ├── last-run.json            # Heartbeat: written on every run
 │   └── seen-listings.json       # IDs + first-seen dates; committed by workflow
 ├── LICENSE

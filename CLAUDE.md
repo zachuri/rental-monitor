@@ -16,23 +16,7 @@ required.
 
 ## Repository layout
 
-```
-.
-├── .github/workflows/
-│   ├── monitor.yml          # Daily monitor: fetch → filter → diff → issue → commit
-│   └── setup.yml            # One-shot validator: config fields + API key presence
-├── data/
-│   ├── fixtures/
-│   │   ├── oc-sample-response.json # Default fixture for the configured search
-│   └── sample-response.json    # Generic synthetic listings
-│   ├── last-run.json             # Heartbeat written on every run (committed by workflow)
-│   └── seen-listings.json        # Persisted listing IDs + firstSeen dates
-├── monitor-config.yml       # User-editable: zip_code, streets, price_caps, bedrooms
-├── simulate.sh              # Local dry-run: replays the full workflow against the fixture
-├── README.md
-├── NOTICE                   # Rentcast attribution + personal-use scope
-└── LICENSE                  # MIT
-```
+See [README.md - Repository layout](README.md#repository-layout).
 
 ---
 
@@ -81,18 +65,10 @@ The street regex passed to `jq test()` uses the **oniguruma** engine. Key rules:
 
 ## Local testing
 
-`simulate.sh` replays every named workflow step against the fixture file — no API
-calls, no file writes, no issues opened:
-
-```bash
-./simulate.sh                              # uses data/fixtures/oc-sample-response.json
-./simulate.sh /path/to/real-response.json  # test against actual API data
-```
-
-Expected output with the default fixture: **1 listing passes** (one bedroom below
-$2,000), **3 excluded** (at cutoff, above cutoff, or wrong bedroom count).
-
-`yq` must be installed locally (`brew install yq` on macOS).
+See [README.md - Local testing with the fixture](README.md#local-testing-with-the-fixture)
+for prerequisites, commands, and expected results. To use a saved API response,
+run `./simulate.sh /path/to/real-response.json`; no API calls, file writes, or
+issues are created.
 
 ---
 
@@ -117,8 +93,8 @@ $2,000), **3 excluded** (at cutoff, above cutoff, or wrong bedroom count).
 ## Making changes
 
 1. Edit `monitor-config.yml` to change search parameters — no workflow edits needed.
-2. After any workflow change, run `./simulate.sh` to confirm the fixture still
-   produces exactly 1 passing listing.
+2. After any workflow change, run the local checks documented in
+   [README.md](README.md#local-testing-with-the-fixture).
 3. Test setup validation logic by temporarily breaking `monitor-config.yml` and
    running the relevant `yq`/bash checks from `setup.yml` manually.
 4. Do not commit `data/seen-listings.json` or `data/last-run.json` by hand — the
