@@ -11,12 +11,9 @@ search:
 # Empty means area-wide matching. Add street names later to narrow the search.
 streets: []
 
-# Maximum total monthly rent for whole-unit listings. These caps correspond to
-# the private per-person ceiling supplied for a household matching the bedroom
-# count. The monitor does not find individual room or roommate listings.
+# Inclusive whole-unit rent cap, set one cent below $2,000.
 price_caps:
-  2br: 3600
-  3br: 5400
+  1br: 1999.99
 
-# Search whole 2- and 3-bedroom units.
-bedrooms: "2:3"
+# Search for exactly one bedroom.
+bedrooms: "1"

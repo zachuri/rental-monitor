@@ -133,13 +133,13 @@ area-wide and price-cap behavior in this private configuration. You can test
 the full pipeline locally without making any API calls:
 
 ```bash
-./simulate.sh data/fixtures/oc-sample-response.json
+./simulate.sh
 tests/test_build_search_query.sh
 tests/test_oc_simulation.sh
 ```
 
-Expected: the query-builder and area-wide simulation tests pass. The simulated
-monitor accepts two in-budget fixtures and excludes the over-cap fixture.
+Expected: the tests pass. The simulated monitor accepts the one-bedroom rental
+below $2,000 and rejects rents at or above $2,000 and the cheaper two-bedroom rental.
 
 ---
 

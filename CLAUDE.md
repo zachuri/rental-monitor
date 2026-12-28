@@ -23,7 +23,8 @@ required.
 │   └── setup.yml            # One-shot validator: config fields + API key presence
 ├── data/
 │   ├── fixtures/
-│   │   └── sample-response.json  # 6 synthetic listings for local testing (3 pass, 3 fail)
+│   │   ├── oc-sample-response.json # Default fixture for the configured search
+│   └── sample-response.json    # Generic synthetic listings
 │   ├── last-run.json             # Heartbeat written on every run (committed by workflow)
 │   └── seen-listings.json        # Persisted listing IDs + firstSeen dates
 ├── monitor-config.yml       # User-editable: zip_code, streets, price_caps, bedrooms
@@ -84,13 +85,12 @@ The street regex passed to `jq test()` uses the **oniguruma** engine. Key rules:
 calls, no file writes, no issues opened:
 
 ```bash
-./simulate.sh                              # uses data/fixtures/sample-response.json
+./simulate.sh                              # uses data/fixtures/oc-sample-response.json
 ./simulate.sh /path/to/real-response.json  # test against actual API data
 ```
 
-Expected output with the default fixture: **3 listings pass** (fixture-001/002/003),
-**3 excluded** (fixture-004 over 2br cap, fixture-005 wrong street, fixture-006 over
-3br cap). If the counts are wrong, the street regex or price filter is broken.
+Expected output with the default fixture: **1 listing passes** (one bedroom below
+$2,000), **3 excluded** (at cutoff, above cutoff, or wrong bedroom count).
 
 `yq` must be installed locally (`brew install yq` on macOS).
 
@@ -118,7 +118,7 @@ Expected output with the default fixture: **3 listings pass** (fixture-001/002/0
 
 1. Edit `monitor-config.yml` to change search parameters — no workflow edits needed.
 2. After any workflow change, run `./simulate.sh` to confirm the fixture still
-   produces exactly 3 passing listings.
+   produces exactly 1 passing listing.
 3. Test setup validation logic by temporarily breaking `monitor-config.yml` and
    running the relevant `yq`/bash checks from `setup.yml` manually.
 4. Do not commit `data/seen-listings.json` or `data/last-run.json` by hand — the

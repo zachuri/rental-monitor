@@ -4,16 +4,25 @@ set -euo pipefail
 ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
 cd "$ROOT"
 
-output=$(./simulate.sh data/fixtures/oc-sample-response.json)
+outputs=$(mktemp)
+trap 'rm -f "$outputs"' EXIT
+# Run the actual workflow step that supplies the RentCast bedrooms parameter.
+yq -r '.jobs[].steps[] | select(.id == "config") | .run' .github/workflows/monitor.yml |
+  GITHUB_OUTPUT="$outputs" bash
+grep -qx 'bedrooms=1' "$outputs"
 
-if [[ "$output" != *'after street + price filter: 2'* ]]; then
-  printf 'FAIL expected two qualifying OC fixtures\n%s\n' "$output" >&2
+output=$(./simulate.sh)
+if [[ "$output" != *'after street + price filter: 1'* ||
+      "$output" != *'• '*id=oc-fixture-under-cutoff* ]]; then
+  printf 'FAIL expected only the under-cutoff 1BR to pass\n%s\n' "$output" >&2
   exit 1
 fi
 
-if [[ "$output" != *'oc-fixture-002-over-cap'* ]]; then
-  printf 'FAIL expected the over-cap fixture to be excluded\n%s\n' "$output" >&2
-  exit 1
-fi
+for id in oc-fixture-at-cutoff oc-fixture-above-cutoff oc-fixture-wrong-bedrooms; do
+  if ! grep -q "✗ .*id=$id\$" <<< "$output"; then
+    printf 'FAIL expected %s to be excluded\n%s\n' "$id" "$output" >&2
+    exit 1
+  fi
+done
 
-printf 'PASS area-wide price filtering\n'
+printf 'PASS exact bedroom query and area-wide price filtering\n'
