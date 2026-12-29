@@ -184,6 +184,10 @@
     "firstSeen": "2026-09-12"
   },
   {
+    "id": "1-Park,-Newport---1800-207,-Newport-Beach,-CA-92660",
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "1-Park,-Newport---1800-401,-Newport-Beach,-CA-92660",
     "firstSeen": "2026-11-06"
   },
@@ -2840,6 +2844,10 @@
     "firstSeen": "2026-08-04"
   },
   {
+    "id": "1100-Synergy,---1280,-Irvine,-CA-92614",
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "1101-W-Stevens-Ave,-Apt-157,-Santa-Ana,-CA-92707",
     "firstSeen": "2026-09-13"
   },
@@ -3264,6 +3272,10 @@
     "firstSeen": "2026-08-06"
   },
   {
+    "id": "11750-Euclid-St,-Apt-11,-Garden-Grove,-CA-92840",
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "11750-Euclid-St,-Apt-27,-Garden-Grove,-CA-92840",
     "firstSeen": "2026-08-06"
   },
@@ -3342,6 +3354,10 @@
   {
     "id": "1201-S-Gilbert-St,-Fullerton,-CA-92833",
     "firstSeen": "2026-09-21"
+  },
+  {
+    "id": "1201-Ximeno-Ave,-Long-Beach,-CA-90804",
+    "firstSeen": "2026-12-29"
   },
   {
     "id": "12015-Orange-St,-Norwalk,-CA-90650",
@@ -3654,6 +3670,10 @@
   {
     "id": "12416-Elgers-St,-Cerritos,-CA-90703",
     "firstSeen": "2026-09-16"
+  },
+  {
+    "id": "1243-Rosecrans-Ave,-Fullerton,-CA-92833",
+    "firstSeen": "2026-12-29"
   },
   {
     "id": "12457-Dawn-Ln,-Cerritos,-CA-90703",
@@ -5764,6 +5784,10 @@
     "firstSeen": "2026-11-11"
   },
   {
+    "id": "1600-W-Almond-Ave,---242R,-Orange,-CA-92868",
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "1600-W-Almond-Ave,---243R,-Orange,-CA-92868",
     "firstSeen": "2026-08-05"
   },
@@ -6162,6 +6186,10 @@
   {
     "id": "1703-Avenida-Selva,-Unit-38,-Fullerton,-CA-92833",
     "firstSeen": "2026-10-31"
+  },
+  {
+    "id": "1704-1-2-Morning-Sun-Ave,-Walnut,-CA-91789",
+    "firstSeen": "2026-12-29"
   },
   {
     "id": "17078-Colima-Rd-E,-Unit-327,-Hacienda-Heights,-CA-91745",
@@ -8104,6 +8132,10 @@
     "firstSeen": "2026-10-31"
   },
   {
+    "id": "21581-Kenmare-Dr,-Lake-Forest,-CA-92630",
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "216-Timberwood,-Irvine,-CA-92620",
     "firstSeen": "2026-09-01"
   },
@@ -8700,6 +8732,10 @@
     "firstSeen": "2026-09-21"
   },
   {
+    "id": "231-Preakness-Ct,-Placentia,-CA-92870",
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "2310-E-Jackson-Ave,-Orange,-CA-92867",
     "firstSeen": "2026-11-03"
   },
@@ -9084,6 +9120,10 @@
     "firstSeen": "2026-09-08"
   },
   {
+    "id": "2413-Richmond-Way,-Costa-Mesa,-CA-92626",
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "2415-Applewood-Cir,-Fullerton,-CA-92833",
     "firstSeen": "2026-09-28"
   },
@@ -9262,6 +9302,10 @@
   {
     "id": "24455-Via,-Pansa---339,-Laguna-Niguel,-CA-92677",
     "firstSeen": "2026-08-08"
+  },
+  {
+    "id": "24455-Via,-Pansa---344,-Laguna-Niguel,-CA-92677",
+    "firstSeen": "2026-12-29"
   },
   {
     "id": "24455-Via,-Pansa---345,-Laguna-Niguel,-CA-92677",
@@ -11576,6 +11620,10 @@
     "firstSeen": "2026-10-20"
   },
   {
+    "id": "31-Pinzon,-Rancho-Santa-Margarita,-CA-92688",
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "31-Sentinel-Pl,-Aliso-Viejo,-CA-92656",
     "firstSeen": "2026-12-26"
   },
@@ -12006,6 +12054,10 @@
   {
     "id": "332-W-Summerfield-Cir,-Anaheim,-CA-92802",
     "firstSeen": "2026-08-23"
+  },
+  {
+    "id": "3325-E-2nd-St,-Long-Beach,-CA-90803",
+    "firstSeen": "2026-12-29"
   },
   {
     "id": "3329A-N-Los-Coyotes-Diagonal,-Unit-A,-Long-Beach,-CA-90808",
@@ -13068,12 +13120,20 @@
     "firstSeen": "2026-09-18"
   },
   {
+    "id": "400-Enclave-Cir,---427-303,-Costa-Mesa,-CA-92626",
+    "firstSeen": "2026-12-29"
+  },
+  {
     "id": "400-Enclave-Cir,---429-304,-Costa-Mesa,-CA-92626",
     "firstSeen": "2026-10-30"
   },
   {
     "id": "400-Enclave-Cir,---432-307,-Costa-Mesa,-CA-92626",
     "firstSeen": "2026-09-17"
+  },
+  {
+    "id": "400-Enclave-Cir,---433-203,-Costa-Mesa,-CA-92626",
+    "firstSeen": "2026-12-29"
   },
   {
     "id": "400-Enclave-Cir,---433-305,-Costa-Mesa,-CA-92626",
