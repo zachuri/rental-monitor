@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 # simulate.sh — run the monitor pipeline locally against the fixture file.
 # Usage: ./simulate.sh [path/to/response.json]
-# Defaults to data/fixtures/sample-response.json when no argument is given.
+# Defaults to data/fixtures/oc-sample-response.json when no argument is given.
 #
 # Each section maps directly to a named step in .github/workflows/monitor.yml
 # so you can compare output side-by-side with a real Actions run.
 
 set -euo pipefail
 
-FIXTURE="${1:-data/fixtures/sample-response.json}"
+FIXTURE="${1:-data/fixtures/oc-sample-response.json}"
 SEEN_FILE="data/seen-listings.json"
 
 if ! command -v yq > /dev/null 2>&1; then
